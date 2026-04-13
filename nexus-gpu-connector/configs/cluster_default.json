@@ -1,0 +1,14 @@
+{
+  "master_addr": "127.0.0.1",
+  "master_port": 29500,
+  "backend": "nccl",
+  "nodes": [
+    { "rank": 0, "local_rank": 0, "hostname": "127.0.0.1", "gpu_type": "B300",     "is_coordinator": true  },
+    { "rank": 1, "local_rank": 1, "hostname": "127.0.0.1", "gpu_type": "A100-80GB", "is_coordinator": false },
+    { "rank": 2, "local_rank": 2, "hostname": "127.0.0.1", "gpu_type": "A100-80GB", "is_coordinator": false },
+    { "rank": 3, "local_rank": 3, "hostname": "127.0.0.1", "gpu_type": "A100-80GB", "is_coordinator": false },
+    { "rank": 4, "local_rank": 4, "hostname": "127.0.0.1", "gpu_type": "A100-80GB", "is_coordinator": false },
+    { "rank": 5, "local_rank": 5, "hostname": "127.0.0.1", "gpu_type": "A100-80GB", "is_coordinator": false },
+    { "rank": 6, "local_rank": 6, "hostname": "127.0.0.1", "gpu_type": "A100-80GB", "is_coordinator": false }
+  ]
+}

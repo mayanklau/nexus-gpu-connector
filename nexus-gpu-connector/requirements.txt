@@ -1,0 +1,4 @@
+torch>=2.4.0
+# NOTE: for B300 (Blackwell Ultra, sm_100) you need a CUDA 12.8+ build of PyTorch.
+# Install with:
+#   pip install --pre torch --index-url https://download.pytorch.org/whl/nightly/cu128
